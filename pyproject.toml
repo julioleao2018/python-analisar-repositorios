@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-ranker"
+version = "0.1.0"
+description = "Pragmatic repository prioritization CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["openpyxl>=3.1,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.2,<9"]
+
+[tool.setuptools]
+packages = ["repo_ranker"]

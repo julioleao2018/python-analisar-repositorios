@@ -1,0 +1,33 @@
+{
+  "default_values": {
+    "business_criticality": 3,
+    "operational_exposure": 3
+  },
+  "overrides": {
+    "payments-service": {
+      "business_criticality": 5,
+      "operational_exposure": 4,
+      "notes": "Checkout and payment authorization flow."
+    },
+    "customer-profile-api": {
+      "business_criticality": 4,
+      "operational_exposure": 3,
+      "notes": "Internal customer profile service."
+    },
+    "kafka-connect-salesforce": {
+      "business_criticality": 4,
+      "operational_exposure": 5,
+      "notes": "Connector estate for CRM synchronization."
+    }
+  },
+  "weights": {
+    "code_footprint": 0.12,
+    "repo_topology": 0.08,
+    "complexity_hotspots": 0.14,
+    "dependency_risk": 0.10,
+    "test_gap": 0.14,
+    "automation_gap": 0.10,
+    "business_criticality": 0.18,
+    "operational_exposure": 0.14
+  }
+}
